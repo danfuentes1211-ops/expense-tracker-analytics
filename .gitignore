@@ -1,0 +1,33 @@
+# Node / Express
+node_modules/
+npm-debug.log*
+pnpm-debug.log*
+yarn-error.log*
+backend/dist/
+
+# Entornos y secretos
+.env
+.env.local
+.env.*.local
+
+# Python / FastAPI
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Frontend (Vite / React)
+frontend/dist/
+frontend/.vite/
+
+# Editor / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Base de datos (dumps locales)
+*.sql.gz
+database/dumps/
